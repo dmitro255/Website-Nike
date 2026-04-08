@@ -1,0 +1,46 @@
+.collection--area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.singleImg {
+  width: auto;
+  height: auto;
+}
+
+.titleShopCollection {
+  font-family: "Anton";
+  font-size: 60px;
+  font-weight: 400;
+}
+
+.container--card {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.singleImg {
+  background-color: #ffffff;
+}
+
+.descr {
+  position: relative;
+}
+
+.genderDescr {
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 65px;
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "Anton";
+  font-size: 30px;
+  color: #151414;
+  background-color: #fff;
+}

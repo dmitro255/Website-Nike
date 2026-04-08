@@ -1,0 +1,20 @@
+import React from 'react'
+import '../styles/Description.css'
+function Description() {
+    return (
+        <div className="backgroundColor__container">
+        <div className='container--descr'>
+            <div className='left__block block' >
+                <h1 className='titleDescr'>IT STARTED WITH A HANDSHAKE</h1>
+                <p className='text__descr'>It started with a handshake. Two visionaries, Bill Bowerman and his University of Oregon runner Phil Knight, thought they could do a better job of designing and selling shoes to runners. They were right. Today Nike is the world’s leading innovator in athletic footwear, apparel, equipment and accessories. Along the way, Nike helped the world’s best athletes win races, games and championships.</p>
+            </div>
+            <div className='right__block block'>
+                <h1 className='titleDescr'>WE LEAD WITH INNOVATIVE PRODUCT</h1>
+                <p className='text__descr'>True innovation isn’t just new and different. It’s new and better. It’s surprising. Sometimes it’s shocking. Nobody does that better than Nike. Yet we know you can’t anoint yourself as innovative the consumer ultimately decides that for themselves. That’s why we spend so much time with athletes and consumers listening, observing, studying and then creating products that enhance athletic performance and overall consumer experiences.</p>
+            </div>
+        </div>
+        </div>
+    )
+}
+
+export default Description

@@ -1,0 +1,51 @@
+.container {
+    
+    margin: 0 auto;
+    min-width: 1320px;
+}
+
+.head__nav {
+    display: flex;
+}
+
+
+.both__arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-left: 40px;
+}
+
+.arrow {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #E3DADA;
+    border-radius: 50%;
+}
+
+.card--container {
+    display: flex;
+}
+
+.card--container {
+    gap: 30px;
+}
+
+.titleSport {
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-size: 30px;
+    font-family: 'Anton';
+    font-weight: 400;
+}
+
+.descrSport {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+

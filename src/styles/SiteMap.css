@@ -1,0 +1,43 @@
+.textMap {
+  list-style: none;
+  font-size: 20px;
+  color: #827070;
+  font-weight: 600;
+}
+
+.container--map {
+  padding-top: 100px;
+  padding-bottom: 100px;
+
+  max-width: 1128px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.site__map--link {
+  text-decoration: none;
+}
+
+.titleMap {
+  color: #151414;
+  font-size: 30px;
+  font-weight: 400;
+  font-family: "Anton";
+  margin: 0;
+}
+
+.mapItem {
+  width: 200px;
+  height: 205px;
+}
+
+.mapItem ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  margin-top: 20px;
+}

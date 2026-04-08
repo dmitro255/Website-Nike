@@ -1,0 +1,36 @@
+.container--promo {
+    height: 160px;
+    background-color: #E5BE67;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.mainTitlePromo {
+    font-weight: 400;
+    font-family: 'Anton';
+    color: #151414;
+    font-size: 30px;
+}
+
+.titlePromo {
+    font-size: 30px;
+    color: #151414;
+    font-family: 'Anton';
+    font-weight: 400;
+}
+
+.btnPromo {
+    background-color: #fff;
+    width: 252px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.linkPromo {
+    text-decoration: none;
+}

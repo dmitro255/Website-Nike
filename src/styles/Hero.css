@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+.big_card {
+  max-width: 1320px;  
+  margin: 0 auto;      
+  padding: 0 20px;    
+}
+
+
+.container--smallIntro {
+  margin-bottom: 5px;
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  
+}
+
+.container--smallIntro__text {
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.smallIntro__text {
+  font-weight: 500;
+  font-size: 18px;
+  
+}
+
+.btn__join {
+  color: black;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+/*новый блок */
+
+.retro__title {
+  padding-top: 60px;
+  margin: auto;
+  line-height: 160px;
+  font-size: 140px;
+  font-family: "Anton";
+  font-weight: 500;
+}
+
+.green__background {
+  position: relative;
+  background-color: #72b778;
+  color: #ffffff;
+  background-image:
+    url("../assets/shoes.svg"), url("../assets/circle.svg"),
+    url("../assets/big-circle.svg"), url("../assets/half-circle.svg"),
+    url("../assets/circle-transparent.svg");
+
+  background-position:
+    90% 50%,
+    63% 10%,
+    right top,
+    left bottom,
+    99% 99%;
+  background-repeat: no-repeat;
+  background-size: 55%, 12%, 45%, 12%, 14%;
+  min-height: 100vh;
+}
+
+.voodoo {
+  background-color: #e5be67;
+  width: 487px;
+  height: 173px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.voodoo--title {
+  font-family: "Anton";
+  font-size: 140px;
+  font-weight: 500;
+  color: #151414;
+}
+
+.retro__description {
+  line-height: 36px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.shop__now--btn {
+  background-color: #ffffff;
+  width: 277px;
+  height: 90px;
+}
+
+.shop__now--btn {
+  background-color: #ffffff;
+  width: 277px;
+  height: 90px;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Anton", sans-serif;
+  font-size: 60px;
+  color: #151414;
+  border: none;
+}
+
+.big__shoes {
+  margin-top: 120px;
+  height: auto;
+  transform-origin: center;
+  z-index: 1;
+}
+
+.button__area {
+position: absolute;
+  bottom: 30px;   
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 15px;
+  
+}
+
+.btn {
+  border: none;
+  width: 40px;
+  height: 6px;
+  border-radius: 10px;
+  color: #ffffff;
+
+}
+

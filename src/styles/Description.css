@@ -1,0 +1,29 @@
+.backgroundColor__container {
+  background-color: rgba(171, 187, 112, 0.2);
+  margin-top: 70px;
+  padding-bottom: 50px;
+}
+.container--descr {
+  max-width: 1320px;
+  margin: 0 auto;
+  justify-content: space-between;
+  display: flex;
+}
+
+.titleDescr {
+  font-size: 60px;
+  font-family: "Anton";
+  font-weight: 400;
+}
+
+.text__descr {
+  font-family: "Inter";
+  font-size: 20px;
+  color: #151414;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.block {
+  max-width: 600px;
+}
